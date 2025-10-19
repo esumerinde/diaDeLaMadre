@@ -1,0 +1,8 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* opcional, suavizado */
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
